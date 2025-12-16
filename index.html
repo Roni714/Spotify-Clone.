@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="./spotify.css" />
+</head>
+<body>
+
+<!--- Navigation Bar --->
+<nav class="navbar">
+    <div class="logo">
+        <img src="./covers/spotify.jpg" alt="Spotify Logo" />
+        <span>Spotify</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+    </ul>
+</nav>
+
+<!--- Song List Container --->
+<div class="container">
+
+    <!-- 3D LEFT CARD -->
+     <div class="left-3d-card">
+        <div class="sound-waves">
+        <div class="tilt-card" id="musicCard">
+            <div class="card-glow" id="cardGlow"></div>
+            <img id="cardImg" src="./covers/" alt="Album Art" />
+
+            <div class="tilt-info">
+                <h3 id="cardTitle">Song Name</h3>
+                <p id="cardSubtitle">Now Playing</p>
+            </div>
+        </div>
+    </div>
+
+    <h1>Best of 2025 * Spotify Clone</h1>
+
+    <div class="songItemContainer">
+
+        <div class="songItem">
+            <img alt="cover" />
+            <span class="songName">Song Name</span>
+            <div class="equalizer">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <span class="timestamp">4:03
+                <i id="0" class="far songItemPlay fa-solid fa-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img alt="cover" />
+            <span class="songName">Song Name</span>
+            <div class="equalizer">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <span class="timestamp">1:43
+                <i id="1" class="far songItemPlay fa-solid fa-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img alt="cover" />
+            <span class="songName">Song Name</span>
+            <div class="equalizer">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <span class="timestamp">2:30
+                <i id="2" class="far songItemPlay fa-solid fa-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img alt="cover" />
+            <span class="songName">Song Name</span>
+            <div class="equalizer">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <span class="timestamp">1:55
+                <i id="3" class="far songItemPlay fa-solid fa-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img alt="cover" />
+            <span class="songName">Song Name</span>
+            <div class="equalizer">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <span class="timestamp">2:50
+                <i id="4" class="far songItemPlay fa-solid fa-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img alt="cover" />
+            <span class="songName">Song Name</span>
+            <div class="equalizer">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <span class="timestamp">1:42
+                <i id="5" class="far songItemPlay fa-solid fa-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img alt="cover" />
+            <span class="songName">Song Name</span>
+            <div class="equalizer">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <span class="timestamp">1:46
+                <i id="6" class="far songItemPlay fa-solid fa-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img alt="cover" />
+            <span class="songName">Song Name</span>
+            <div class="equalizer">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <span class="timestamp">1:51
+                <i id="7" class="far songItemPlay fa-solid fa-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img alt="cover" />
+            <span class="songName">Song Name</span>
+            <div class="equalizer">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <span class="timestamp">1:23
+                <i id="8" class="far songItemPlay fa-solid fa-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img alt="cover" />
+            <span class="songName">Song Name</span>
+            <div class="equalizer">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <span class="timestamp">1:15
+                <i id="9" class="far songItemPlay fa-solid fa-play"></i>
+            </span>
+        </div>
+
+    </div>
+</div>
+
+<!--- Bottom Player Controls --->
+<div class="bottom">
+    <input type="range" id="ProgressBar" value="0" min="0" max="100" />
+    
+    <div class="nowPlayingBox">
+        <img src="./covers/" alt="cover" id="nowPlayingImg" />
+        <div class="nowPlayingText">
+            <span id="masterSongName">Select a song to play</span>
+        </div>
+        <img src="./covers/playing.gif" width="50px" id="gif" alt="playing" />
+    </div>
+
+    <div class="icons">
+        <i class="fa-solid fa-2x fa-backward" id="previous"></i>
+        <i class="fa-solid fa-2x fa-play-circle" id="masterPlay"></i>
+        <i class="fa-solid fa-2x fa-forward" id="next"></i>
+        <i class="fa-solid fa-shuffle" id="shuffle"></i>
+    </div>
+
+</div>
+
+<script src="https://kit.fontawesome.com/dde189e70c.js" crossorigin="anonymous"></script>
+<script src="./spotify.js"></script>
+
+</body>
+</html>
